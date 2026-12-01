@@ -1,0 +1,13 @@
+{
+  "micro_dim": 116,
+  "health_dim": 149,
+  "bmq_class_weights": [
+    0.41594827586206895,
+    4.488372093023256,
+    2.6805555555555554
+  ],
+  "ibs_pos_weight": 8.833333333333334,
+  "num_features": 46,
+  "cat_features": 103,
+  "total_health_features": 149
+}

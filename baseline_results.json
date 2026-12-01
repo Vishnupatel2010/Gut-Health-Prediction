@@ -1,0 +1,208 @@
+{
+  "Bowel_Movement_Quality": {
+    "LogisticRegression": {
+      "accuracy": 0.726,
+      "precision": 0.5038,
+      "recall": 0.547,
+      "f1": 0.5197,
+      "roc_auc": 0.8033,
+      "confusion_matrix": [
+        [
+          47,
+          4,
+          8
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          5,
+          0,
+          4
+        ]
+      ]
+    },
+    "RandomForest": {
+      "accuracy": 0.8082,
+      "precision": 0.2694,
+      "recall": 0.3333,
+      "f1": 0.298,
+      "roc_auc": 0.8006,
+      "confusion_matrix": [
+        [
+          59,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0
+        ],
+        [
+          9,
+          0,
+          0
+        ]
+      ]
+    },
+    "GradientBoosting": {
+      "accuracy": 0.7945,
+      "precision": 0.2685,
+      "recall": 0.3277,
+      "f1": 0.2952,
+      "roc_auc": 0.661,
+      "confusion_matrix": [
+        [
+          58,
+          1,
+          0
+        ],
+        [
+          5,
+          0,
+          0
+        ],
+        [
+          9,
+          0,
+          0
+        ]
+      ]
+    },
+    "MLP_Baseline": {
+      "accuracy": 0.8082,
+      "precision": 0.6953,
+      "recall": 0.4868,
+      "f1": 0.5381,
+      "roc_auc": 0.7681,
+      "confusion_matrix": [
+        [
+          56,
+          0,
+          3
+        ],
+        [
+          3,
+          2,
+          0
+        ],
+        [
+          8,
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "IBS": {
+    "LogisticRegression": {
+      "accuracy": 0.84,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.625,
+      "confusion_matrix": [
+        [
+          63,
+          9
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    "RandomForest": {
+      "accuracy": 0.96,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.7593,
+      "confusion_matrix": [
+        [
+          72,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    "GradientBoosting": {
+      "accuracy": 0.96,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.8611,
+      "confusion_matrix": [
+        [
+          72,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    "MLP_Baseline": {
+      "accuracy": 0.8667,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.6481,
+      "confusion_matrix": [
+        [
+          65,
+          7
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    }
+  },
+  "IBD": {
+    "RandomForest": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "roc_auc": 1.0,
+      "confusion_matrix": [
+        [
+          75,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "note": "All test samples genuine IBD=No in DP5 microbiome sequencing cohort."
+    },
+    "MLP_Baseline": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "roc_auc": 1.0,
+      "confusion_matrix": [
+        [
+          75,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "note": "All test samples genuine IBD=No in DP5 microbiome sequencing cohort."
+    }
+  }
+}

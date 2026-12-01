@@ -1,0 +1,83 @@
+{
+  "total_samples": 744,
+  "target_counts": {
+    "BOWEL_MOVEMENT_QUALITY": {
+      "Normal (3-4)": 582,
+      "Diarrhea (5-7)": 90,
+      "Constipated (1-2)": 53,
+      "nan": 19
+    },
+    "IBS": {
+      "No": 670,
+      "Yes": 70,
+      "nan": 4
+    },
+    "IBD": {
+      "No": 744
+    }
+  },
+  "alpha_diversity_summary": {
+    "shannon": {
+      "count": 744.0,
+      "mean": 4.8289,
+      "std": 0.8329,
+      "min": 0.951,
+      "25%": 4.3723,
+      "50%": 4.9307,
+      "75%": 5.4073,
+      "max": 6.5131
+    },
+    "observed_otus": {
+      "count": 744.0,
+      "mean": 102.3333,
+      "std": 29.6352,
+      "min": 29.0,
+      "25%": 80.0,
+      "50%": 101.0,
+      "75%": 122.0,
+      "max": 194.0
+    },
+    "chao1": {
+      "count": 744.0,
+      "mean": 143.9856,
+      "std": 48.7675,
+      "min": 37.4286,
+      "25%": 105.9167,
+      "50%": 138.2917,
+      "75%": 175.5389,
+      "max": 311.3913
+    },
+    "faith_pd": {
+      "count": 744.0,
+      "mean": 13.1541,
+      "std": 3.2025,
+      "min": 5.6739,
+      "25%": 10.731,
+      "50%": 12.859,
+      "75%": 15.3185,
+      "max": 23.5751
+    }
+  },
+  "top_5_abundant_genera": [
+    {
+      "genus": "Bacteroides",
+      "mean_pct": 25.446
+    },
+    {
+      "genus": "Faecalibacterium",
+      "mean_pct": 9.486
+    },
+    {
+      "genus": "Roseburia",
+      "mean_pct": 4.616
+    },
+    {
+      "genus": "Prevotella",
+      "mean_pct": 4.479
+    },
+    {
+      "genus": "NA.1",
+      "mean_pct": 4.158
+    }
+  ]
+}
